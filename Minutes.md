@@ -3,3 +3,9 @@
   * Time Out: 9/2/2021 @ 8:01pm
   * Total Time: 46 minutes
   * Description: Discussion concerning tools and upcoming assignments was held during this meeting. This includes accessing GitHub and setting up Trello to make assignments to individuals crystal clear. 
+
+* Meeting 2
+  * Time In: 9/9/2021 @ 6:35pm
+  * Time Out: 9/9/2021 @ 7:35pm
+  * Total Time: 60 minutes
+  * Description: Items concerning GitHub and its operations were completed. We concluded that minor edits and the commits/pull requests would be done as of 9/10.
