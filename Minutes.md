@@ -9,3 +9,9 @@
   * Time Out: 9/9/2021 @ 7:35pm
   * Total Time: 60 minutes
   * Description: Items concerning GitHub and its operations were completed. We concluded that minor edits and the commits/pull requests would be done as of 9/10.
+
+* Meeting 3
+  * Time In: 9/16/2021 @ 6:42pm
+  * Time Out: 9/16/2021 @ 7:22pm
+  * Total Time: 40 minutes
+  * Description: New goals were discussed and set. Individual assignments were given as discussed among the group.
