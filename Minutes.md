@@ -15,3 +15,9 @@
   * Time Out: 9/16/2021 @ 7:22pm
   * Total Time: 40 minutes
   * Description: New goals were discussed and set. Individual assignments were given as discussed among the group.
+
+* Meeting 4
+  * Time In: 9/23/2021 @ 6:35pm
+  * Time Out: 9/23/2021 @ pm
+  * Total Time: minutes
+  * Description: 
