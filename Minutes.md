@@ -18,6 +18,6 @@
 
 * Meeting 4
   * Time In: 9/23/2021 @ 6:35pm
-  * Time Out: 9/23/2021 @ pm
-  * Total Time: minutes
-  * Description: 
+  * Time Out: 9/23/2021 @ 7:32pm
+  * Total Time: 57minutes
+  * Description: We discussed backend work concerning connected buttons and inputs on the webpages as well as server/database options and their implementations.
