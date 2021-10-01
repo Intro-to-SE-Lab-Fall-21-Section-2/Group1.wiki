@@ -24,6 +24,6 @@
 
 * Meeting 5
   * Time In: 9/30/2021 @ 8:25pm
-  * Time Out: 9/30/2021 @ 7:32pm
-  * Total Time:  minutes
-  * Description: 
+  * Time Out: 9/30/2021 @ 9:00pm
+  * Total Time:  35 minutes
+  * Description: We discussed the server and its activity. One member aided in given us some direction on how to use Flask, one of our choice languages. Further discussion on final HTML files were brought up and showing of some of the pages.
