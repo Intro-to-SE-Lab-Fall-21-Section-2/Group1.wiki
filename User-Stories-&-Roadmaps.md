@@ -5,6 +5,10 @@
 * [Gmail API OATH 2.0](https://developers.google.com/gmail/api/auth/web-server)
 * [Flask Documentation](https://flask.palletsprojects.com/en/2.0.x/quickstart/#file-uploads)
 
+TASK BREAK DOWN:
+- Provide login and sign-up page with no complexity issues 
+- Provide entry fields to receive information 
+
 # 2. As an end-user, I need my login to be secure so that my account is as secure as possible.
 * The application must support HTTPS to ensure that all traffic between the client and server is encrypted.
 * Certificate to be obtained from [letsencrypt.org](https://letsencrypt.org)
