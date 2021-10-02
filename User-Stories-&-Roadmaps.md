@@ -57,7 +57,7 @@ TASK BREAK DOWN:
 * [Filtering Messages - Gmail API](https://developers.google.com/gmail/api/guides/filtering)
 
 TASK BREAK DOWN: 
--Ensure pop up compose box allows user to stay on the page
+- Ensure pop up compose box allows user to stay on the page
 
 # 7. As an end-user, I need my email search feature to be easy to use so that strange syntax does not hinder me from quickly searching for an email.
 * Application's use of regular expression should make it easy for user to search their inboxes for emails using a variety of parameters.
@@ -80,7 +80,7 @@ TASK BREAK DOWN:
 * [GET requests in Flask](https://flask.palletsprojects.com/en/2.0.x/quickstart/#accessing-request-data)
 
 TASK BREAK DOWN: 
-- Add recognition of what the user meant when searching emails 
+- Provide forwarding options for the user 
 
 # 9. As an end-user, I need to be able to send attachments so that crucial images and documents can be received my peers and coworker.
 * Application needs to support file upload via Flask.
@@ -88,4 +88,4 @@ TASK BREAK DOWN:
 * More information on [using Flask for file upload](https://flask.palletsprojects.com/en/2.0.x/quickstart/#file-uploads) and [uploading attachments via the Gmail API](https://developers.google.com/gmail/api/guides/uploads)
 
 TASK BREAK DOWN: 
-- Provide forwarding options for the user 
+- Allow user to send attachments  
