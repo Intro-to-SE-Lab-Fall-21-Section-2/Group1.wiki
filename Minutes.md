@@ -27,3 +27,9 @@
   * Time Out: 9/30/2021 @ 9:00pm
   * Total Time:  35 minutes
   * Description: We discussed the server and its activity. One member aided in given us some direction on how to use Flask, one of our choice languages. Further discussion on final HTML files were brought up and showing of some of the pages.
+
+* Meeting 6
+  * Time In: 10/14/2021 @ 5:10pm
+  * Time Out: 10/14/2021 @ 9:00pm
+  * Total Time:  35 minutes
+  * Description: The use of the Google API and flask were discussed in this meeting. We saw how we could connect the HTML pages and the back end working together. We discussed some goals of getting everything connected and working correctly.
