@@ -30,6 +30,6 @@
 
 * Meeting 6
   * Time In: 10/14/2021 @ 5:10pm
-  * Time Out: 10/14/2021 @ 9:00pm
-  * Total Time:  35 minutes
-  * Description: The use of the Google API and flask were discussed in this meeting. We saw how we could connect the HTML pages and the back end working together. We discussed some goals of getting everything connected and working correctly.
+  * Time Out: 10/14/2021 @ 7:10pm
+  * Total Time:  180 minutes
+  * Description: The use of the Google API and flask were discussed in this meeting. We saw how we could connect the HTML pages and the back end working together. We discussed some goals of getting everything connected and working correctly as well as where to find the last assignments for this sprint.
