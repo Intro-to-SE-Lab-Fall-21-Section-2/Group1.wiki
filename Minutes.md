@@ -36,6 +36,6 @@
 
 * Meeting 6
   * Time In: 10/21/2021 @ 5:30pm
-  * Time Out: 10/21/2021 @ :pm
-  * Total Time:  180 minutes
-  * Description: 
+  * Time Out: 10/21/2021 @ 7:30pm
+  * Total Time:  120 minutes
+  * Description: We finished the base line functions needed for sprint 3 and presented. We quickly discussed the additional requirements we wanted to present before we left and make a few decisions on trivial things.
